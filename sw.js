@@ -1,5 +1,5 @@
-/* Fênix | O Sabidinho v1.8 — service worker (offline). O cache acompanha a versão do app. */
-const C = "fenix-leitura-v1.8";
+/* Fênix | O Sabidinho v2.1 — service worker (offline). O cache acompanha a versão do app. */
+const C = "fenix-leitura-v2.1";
 const A = ["./", "index.html", "manifest.json"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(C).then(c => Promise.all(A.map(u => c.add(new Request(u, { cache: "reload" }))))).then(() => self.skipWaiting()));

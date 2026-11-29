@@ -1,7 +1,7 @@
-Fênix | Leitura v1.2 (Fênix Soluções Tecnológicas) - Livro das Regras v5.7, fenix-core v5.7
-Publicar: envie index.html, manifest.json e sw.js para a raiz do site (mesma pasta).
-fenix-leitura-v1.2.html e index.html são idênticos; versoes/ guarda a v1.2 e a v1.1 (retorno).
-Novidades: metas do ano, sequência de dias lendo, ISBN/capa/editora/ano/resenha no livro.
-Regras do Firestore: veja DOC/firestore-trecho-fenix-leitura.rules (conferir contra o firestore.rules oficial).
-Manual: MD/fenix-leitura-manual-v1.2.md e DOC/fenix-leitura-manual-v1.2.pdf (também em Ajuda no app).
-Retorno: v1.1 (versoes/fenix-leitura-v1.1.html) ou v1.0 (Fenix_Leitura_v1.0.html).
+Fênix | O Sabidinho v2.1 (Fênix Soluções Tecnológicas) - Livro das Regras v6.7, fenix-core v6.7
+Cada livro lido, um novo conhecimento conquistado.
+Publicar: envie para a raiz do site index.html, manifest.json e sw.js, e as pastas icone/, manual/ e versoes/.
+index.html é o app; versoes/ guarda a v2.1 (Fenix_O_Sabidinho_v2.1.html) e as anteriores (retorno: v2.0 a v1.1; até a v1.6 o app se chamava Fênix | Leitura).
+Novidade da v2.1: manual com textos e imagens das novidades da v2.0 (nenhuma mudança nos dados).
+Atenção: o identificador interno continua fenix-leitura (dados no aparelho e na nuvem). Não renomeie, ou os dados não serão encontrados.
+Manual: manual/fenix-sabidinho-manual-v2.1.md e .pdf (também em Ajuda no app).
