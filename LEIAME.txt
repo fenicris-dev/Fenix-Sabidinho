@@ -1,0 +1,7 @@
+Fênix | O Sabidinho v2.4 (Fênix Soluções Tecnológicas) - Livro das Regras v6.7, fenix-core v6.7
+Cada livro lido, um novo conhecimento conquistado.
+Publicar: envie para a raiz do site index.html, manifest.json e sw.js, e as pastas icone/, manual/ e versoes/.
+index.html é o app; versoes/ guarda a v2.4 (Fenix_O_Sabidinho_v2.4.html) e as anteriores (retorno: v2.3 a v1.1; até a v1.6 o app se chamava Fênix | Leitura).
+Novidade da v2.4: QR Code do app em Ajuda > Compartilhar (mostrar, baixar PNG e copiar o link).
+Atenção: o identificador interno continua fenix-leitura (dados no aparelho e na nuvem). Não renomeie, ou os dados não serão encontrados.
+Manual: manual/fenix-sabidinho-manual-v2.4.md e .pdf (também em Ajuda no app).
